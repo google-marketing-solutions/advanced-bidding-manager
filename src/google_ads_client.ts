@@ -17,7 +17,7 @@
 /**
  * The Google Ads API endpoint.
  */
-export const API_ENDPOINT = 'https://googleads.googleapis.com/v20/customers/';
+export const API_ENDPOINT = 'https://googleads.googleapis.com/v26/customers/';
 
 /**
  * The bidding strategy type.
